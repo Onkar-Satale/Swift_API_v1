@@ -1,4 +1,4 @@
-# ⚡ Swift API v2.0 – Intelligent Full-Stack API Testing & History-Grounded AI Debugging Platform
+# ⚡ Swift API v1.0 – Intelligent Full-Stack API Testing & History-Grounded AI Debugging Platform
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 [![React](https://img.shields.io/badge/React-18-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactjs.org/)
