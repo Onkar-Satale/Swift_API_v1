@@ -40,7 +40,7 @@ async def bot_api(request: Request, req_data: BotRequest):
 
 @router.post("/failure-assist")
 async def failure_assist_api(request: Request, req_data: FailureAssistRequest):
-    """History-Grounded RAG failure diagnosis, root-cause prediction, and confirmed auto-fix (V2)."""
+    """History-Grounded RAG failure diagnosis, root-cause prediction, and confirmed auto-fix (V1)."""
     logger.info(f"Incoming /failure-assist request for status: {req_data.status} on URL: {req_data.url}")
     try:
         result = await generate_failure_diagnosis(req_data)
@@ -54,7 +54,7 @@ async def failure_assist_api(request: Request, req_data: FailureAssistRequest):
 
 @router.post("/compare")
 async def compare_history_api(request: Request, req_data: CompareRequest):
-    """Side-by-side execution comparison and historical divergence explanation (V2)."""
+    """Side-by-side execution comparison and historical divergence explanation (V1)."""
     logger.info(f"Incoming /compare request between attempts")
     try:
         result = await generate_history_comparison(req_data)

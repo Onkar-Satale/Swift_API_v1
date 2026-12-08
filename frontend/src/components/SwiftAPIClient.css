@@ -699,9 +699,9 @@ body {
   font-size: 12px !important;
 }
 
-/* V2 Response Header Action Pills */
+/* V1 Response Header Action Pills */
 
-.v2-tool-pill-btn {
+.v1-tool-pill-btn {
   background: rgba(168, 85, 247, 0.08);
   border: 1px solid rgba(168, 85, 247, 0.3);
   color: #c084fc;
@@ -716,7 +716,7 @@ body {
   gap: 4px;
 }
 
-.v2-tool-pill-btn:hover {
+.v1-tool-pill-btn:hover {
   background: rgba(168, 85, 247, 0.2);
   color: #fff;
   border-color: #a855f7;

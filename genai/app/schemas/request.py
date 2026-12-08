@@ -1,6 +1,6 @@
 """
 Pydantic Data Models & Validation Schemas
-Defines structured input payload requirements for AI service endpoints (V1 & V2 + RAG).
+Defines structured input payload requirements for AI service endpoints (V1 + RAG).
 """
 
 from pydantic import BaseModel, Field

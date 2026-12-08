@@ -28,16 +28,16 @@ router.use(authMiddleware);
 // AI Chatbot interaction endpoint (V1)
 router.post('/bot', aiRateLimiter, botValidator, botHandler);
 
-// Automatic AI Failure Assistant & Auto-Fix recommendation (V2 + RAG)
+// Automatic AI Failure Assistant & Auto-Fix recommendation (V1 + RAG)
 router.post('/failure-assist', aiRateLimiter, failureAssistValidator, failureAssistHandler);
 
-// Side-by-side history comparison & differential diagnosis (V2)
+// Side-by-side history comparison & differential diagnosis (V1)
 router.post('/compare', aiRateLimiter, compareValidator, compareHandler);
 
-// RAG Memory Indexing: Record verified resolution episode (V2 RAG)
+// RAG Memory Indexing: Record verified resolution episode (V1 RAG)
 router.post('/rag/index-episode', aiRateLimiter, indexEpisodeValidator, indexEpisodeHandler);
 
-// RAG Memory Retrieval: Search relevant past resolutions (V2 RAG)
+// RAG Memory Retrieval: Search relevant past resolutions (V1 RAG)
 router.post('/rag/retrieve', aiRateLimiter, retrieveEpisodesValidator, retrieveEpisodesHandler);
 
 export default router;

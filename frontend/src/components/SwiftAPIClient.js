@@ -93,7 +93,7 @@ export default function SwiftAPIClient() {
   const [loading, setLoading] = useState(false);
   const [errorMsg, setErrorMsg] = useState("");
 
-  // Modals state for V2
+  // Modals state for V1
   const [showTimelineModal, setShowTimelineModal] = useState(false);
   const [timelineTargetUrl, setTimelineTargetUrl] = useState("");
   const [showCompareModal, setShowCompareModal] = useState(false);
@@ -304,7 +304,7 @@ export default function SwiftAPIClient() {
   };
 
   // -------------------------------------------------------------
-  // 🔹 V2: AUTOMATIC AI FAILURE ASSISTANT TRIGGER
+  // 🔹 V1: AUTOMATIC AI FAILURE ASSISTANT TRIGGER
   // -------------------------------------------------------------
   const triggerAutoFailureAssistant = async ({
     method,
@@ -378,7 +378,7 @@ export default function SwiftAPIClient() {
 
 
   // -------------------------------------------
-  // SEND REQUEST (V1 + V2 EVENT-DRIVEN FLOW)
+  // SEND REQUEST (V1 EVENT-DRIVEN FLOW)
   // -------------------------------------------
   const handleSend = async () => {
     setErrorMsg("");
@@ -479,7 +479,7 @@ export default function SwiftAPIClient() {
           showToast("⚠️ Your login session has expired. Please log in again.");
         }
 
-        // V2: Auto-trigger failure workflow on proxy execution error
+        // V1: Auto-trigger failure workflow on proxy execution error
         triggerAutoFailureAssistant({
           method,
           url: finalUrl,
@@ -543,7 +543,7 @@ export default function SwiftAPIClient() {
 
       setHistory(prev => [newHistoryItem, ...prev]);
 
-      // 🔹 V2: AUTOMATIC FAILURE ASSISTANT TRIGGER (4xx, 5xx, or ERR)
+      // 🔹 V1: AUTOMATIC FAILURE ASSISTANT TRIGGER (4xx, 5xx, or ERR)
       const isFailure =
         String(statusCode).startsWith("4") ||
         String(statusCode).startsWith("5") ||
@@ -561,7 +561,7 @@ export default function SwiftAPIClient() {
           response: respBody
         });
       } else {
-        // 🔹 V2 RAG: Index verified resolution episode into RAG memory if an auto-fix was resolved
+        // 🔹 V1 RAG: Index verified resolution episode into RAG memory if an auto-fix was resolved
         if (appliedFixInfo) {
           const backendUrl = process.env.REACT_APP_BACKEND_URL;
           const userIdentifier = localStorage.getItem("userId") || getUserIdFromToken() || "guest";
@@ -597,7 +597,7 @@ export default function SwiftAPIClient() {
       setStatus("ERR");
       setResponse({ error: err.message });
 
-      // V2: Auto-trigger failure workflow on catch exception
+      // V1: Auto-trigger failure workflow on catch exception
       triggerAutoFailureAssistant({
         method,
         url,
@@ -905,11 +905,11 @@ export default function SwiftAPIClient() {
             </div>
 
             <div className="response-right" style={{ display: "flex", alignItems: "center", gap: "6px" }}>
-              {/* V2: Timeline Button */}
+              {/* V1: Timeline Button */}
               {history.length > 0 && (
                 <button
                   type="button"
-                  className="v2-tool-pill-btn"
+                  className="v1-tool-pill-btn"
                   onClick={() => handleOpenTimeline(url)}
                   title="Open Testing Timeline"
                 >
@@ -917,11 +917,11 @@ export default function SwiftAPIClient() {
                 </button>
               )}
 
-              {/* V2: Compare Button */}
+              {/* V1: Compare Button */}
               {history.length >= 2 && (
                 <button
                   type="button"
-                  className="v2-tool-pill-btn"
+                  className="v1-tool-pill-btn"
                   onClick={() => handleOpenCompare(history[1], history[0])}
                   title="Compare History Capsules"
                 >
@@ -1037,7 +1037,7 @@ export default function SwiftAPIClient() {
         )}
 
 
-        {/* V2: Testing Timeline Modal */}
+        {/* V1: Testing Timeline Modal */}
         {showTimelineModal && (
           <TestingTimelineModal
             currentEndpoint={timelineTargetUrl || url}
@@ -1051,7 +1051,7 @@ export default function SwiftAPIClient() {
           />
         )}
 
-        {/* V2: History Capsule Comparison Modal */}
+        {/* V1: History Capsule Comparison Modal */}
         {showCompareModal && (
           <HistoryComparisonModal
             attemptA={compareAttemptA}

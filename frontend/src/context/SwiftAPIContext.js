@@ -46,7 +46,7 @@ export const SwiftAPIProvider = ({ children }) => {
     { from: "bot", text: "Hi 👋 I’m your J.A.R.V.I.S. API assistant! You can ask me questions about API testing, HTTP protocols, headers, status codes, or request structures. ⚠️ Please note that I only answer questions related to API testing and development." }
   ]);
 
-  // V2: applied fix state
+  // V1: applied fix state
   const [appliedFixInfo, setAppliedFixInfo] = useState(null);
 
   useEffect(() => {

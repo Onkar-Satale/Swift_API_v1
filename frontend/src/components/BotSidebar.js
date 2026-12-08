@@ -379,7 +379,7 @@ export default function BotSidebar({
               </div>
             )}
 
-            {/* V2 STRUCTURED FAILURE ASSISTANT MESSAGE */}
+            {/* V1 STRUCTURED FAILURE ASSISTANT MESSAGE */}
             {msg.from === "bot" && msg.type === "failure_assist" && msg.diagnosis && (() => {
               const isRag =
                 Array.isArray(msg.retrievedEpisodes) &&

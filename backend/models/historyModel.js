@@ -1,6 +1,6 @@
 import mongoose from 'mongoose';
 
-// Subdocument schema representing an executed API request entry in user history (V1 + V2 enriched).
+// Subdocument schema representing an executed API request entry in user history (V1 enriched).
 const historySchema = new mongoose.Schema(
   {
     method: { type: String, default: 'GET' },

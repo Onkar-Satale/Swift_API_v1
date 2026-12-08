@@ -37,7 +37,7 @@ export const botHandler = async (req, res, next) => {
 
 
 
-// Handles automated failure diagnosis, root cause prediction, and auto-fix recommendations (V2 + RAG).
+// Handles automated failure diagnosis, root cause prediction, and auto-fix recommendations (V1 + RAG).
 export const failureAssistHandler = async (req, res, next) => {
   try {
     const response = await axios.post(`${genaiUrl}/failure-assist`, {
@@ -53,7 +53,7 @@ export const failureAssistHandler = async (req, res, next) => {
   }
 };
 
-// Handles side-by-side comparison between two execution history capsules (V2).
+// Handles side-by-side comparison between two execution history capsules (V1).
 export const compareHandler = async (req, res, next) => {
   try {
     const response = await axios.post(`${genaiUrl}/compare`, req.body, {

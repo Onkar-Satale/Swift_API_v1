@@ -8,7 +8,7 @@
 [![MongoDB](https://img.shields.io/badge/MongoDB-Database-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)](https://www.mongodb.com/)
 [![Groq](https://img.shields.io/badge/Groq-AI%20LLM-F05032?style=for-the-badge&logo=openai&logoColor=white)](https://groq.com/)
 
-**Swift API v2.0** is an intelligent, developer-centric API testing and automated debugging platform. Moving beyond traditional REST clients, Swift API introduces **History-Grounded RAG (Retrieval-Augmented Generation)**, **Persistent ChromaDB Vector Memory**, **Confirmed 1-Click AI Auto-Fix**, **History Capsule Comparison**, and **API Testing Timelines**.
+**Swift API v1.0** is an intelligent, developer-centric API testing and automated debugging platform. Moving beyond traditional REST clients, Swift API introduces **History-Grounded RAG (Retrieval-Augmented Generation)**, **Persistent ChromaDB Vector Memory**, **Confirmed 1-Click AI Auto-Fix**, **History Capsule Comparison**, and **API Testing Timelines**.
 
 ---
 
@@ -28,7 +28,7 @@
 
 ```
 ┌────────────────────────────────────────────────────────────────────────────────────────┐
-│                                 CORE v2.0 WORKFLOW                                     │
+│                                 CORE v1.0 WORKFLOW                                     │
 │                                                                                        │
 │   API Request ──► Failure (4xx/5xx) ──► ChromaDB Vector Search (Past Episodes)        │
 │          ▲                                             │                               │
@@ -162,8 +162,8 @@ GENAI_API_SECRET=my_super_secret_ai_token_123
 
 #### 1️⃣ Clone the Repository
 ```bash
-git clone https://github.com/Onkar-Satale/BE-Prioject-Swift_API_v2.0.git
-cd BE-Prioject-Swift_API_v2.0
+git clone https://github.com/Onkar-Satale/Swift_API_v1.git
+cd Swift_API_v1
 ```
 
 #### 2️⃣ Setup & Start Express Backend
@@ -210,7 +210,7 @@ npm start
 
 ## 🔬 Academic Novelty & Research Paper Contributions
 
-Swift API v2.0 introduces novel research contributions for automated software engineering and API testing:
+Swift API v1.0 introduces novel research contributions for automated software engineering and API testing:
 1. **Episodic-RAG Resolution Memory:** Closed-loop case-based reasoning storing historical resolution quadruplets ($E = \langle S_{fail}, D_{root}, A_{fix}, S_{success} \rangle$) in persistent vector space.
 2. **Sub-millisecond Dense HTTP Embeddings:** Fast 64-dimensional domain-specific HTTP vector representation using token modulo hashing and protocol hierarchy weighting without heavy neural models.
 3. **Autonomous Pipeline Self-Healing:** Runtime execution halting, machine-executable JSON fix synthesis, and automatic resumption of multi-step API integration pipelines with dynamic variable preservation.
@@ -304,4 +304,4 @@ Distributed under the **MIT License**. See `LICENSE` for details.
 
 - **Onkar Satale**
 - **GitHub:** [@Onkar-Satale](https://github.com/Onkar-Satale)
-- **Repository:** [BE-Prioject-Swift_API_v2.0](https://github.com/Onkar-Satale/BE-Prioject-Swift_API_v2.0)
+- **Repository:** [Swift_API_v1](https://github.com/Onkar-Satale/Swift_API_v1)
