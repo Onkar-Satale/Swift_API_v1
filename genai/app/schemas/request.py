@@ -7,7 +7,6 @@ from pydantic import BaseModel, Field
 from typing import Dict, Any, Optional, Union, List
 
 
-
 class BotRequest(BaseModel):
     """Payload schema for interactive developer assistant chatbot requests."""
     userId: Optional[str] = "guest"
