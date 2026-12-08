@@ -10,6 +10,8 @@
 
 **Swift API v1.0** is an intelligent, developer-centric API testing and automated debugging platform. Moving beyond traditional REST clients, Swift API introduces **History-Grounded RAG (Retrieval-Augmented Generation)**, **Persistent ChromaDB Vector Memory**, **Confirmed 1-Click AI Auto-Fix**, **History Capsule Comparison**, and **API Testing Timelines**.
 
+🔗 **Live App:** [https://swift-api-v1.vercel.app](https://swift-api-v1.vercel.app)
+
 ---
 
 ## 🌟 Key Features
